@@ -6,7 +6,7 @@
 
 - **Inventaire Détaillé des Matériels** : Maintenez une liste complète de tous vos actifs informatiques (ordinateurs, serveurs, licences, équipements réseau) avec des fiches détaillées (numéros de série, types, dates d'achat, garanties).
 - **Historique des Attributions** : Suivez qui possède quel matériel. Gardez une trace chronologique complète de toutes les dotations et restitutions effectuées par vos collaborateurs.
-- **Gestion des Maintenances** : Planifiez et suivez toutes les opérations de maintenance (préventive et curative) pour réduire les temps d'arrêt.
+- **Gestion des Maintenance** : Planifiez et suivez toutes les opérations de maintenance (préventive et curative) pour réduire les temps d'arrêt.
 - **Suivi des Accords Fournisseurs** : Gérez vos contrats d'assistance et de garantie. Recevez des notifications automatiques avant leur expiration.
 - **Tableau de Bord Dynamique** : Profitez d'une vue d'ensemble grâce à un tableau de bord (développé en OWL) permettant d'analyser vos coûts de maintenance et l'état de votre parc en temps réel.
 - **Import/Export de Données** : Intégrez facilement des données existantes ou générez des rapports Excel via des assistants (wizards) dédiés.
